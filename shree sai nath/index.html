@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shree Sai Nath Enterprises</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+background:#000;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.logo-box{
+display:flex;
+align-items:center;
+gap:12px;
+color:gold;
+}
+
+.logo-box img{
+width:70px;
+height:70px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid gold;
+background:white;
+transition:.5s;
+}
+
+.logo-box img:hover{
+transform:rotate(360deg);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('solar.jpg');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+color:white;
+padding:20px;
+}
+
+.hero-content{
+animation:fadeUp 1.5s ease;
+}
+
+.hero-logo{
+width:130px;
+height:130px;
+border-radius:50%;
+border:5px solid gold;
+margin-bottom:25px;
+object-fit:cover;
+background:white;
+}
+
+.hero-content h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:24px;
+margin-bottom:25px;
+}
+
+.btn{
+background:gold;
+padding:14px 30px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+border-radius:5px;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.08);
+}
+
+/* COUNTER */
+
+.counter-section{
+padding:80px 8%;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.counter-box{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.counter-card{
+background:#1e293b;
+padding:40px;
+border-radius:15px;
+width:300px;
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+transition:.4s;
+}
+
+.counter-card:hover{
+transform:translateY(-10px);
+}
+
+.counter-card h2{
+font-size:55px;
+color:gold;
+margin-bottom:15px;
+}
+
+/* ABOUT */
+
+.about{
+padding:90px 8%;
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about-text h2{
+font-size:45px;
+margin-bottom:20px;
+color:#111;
+}
+
+.about-text p{
+font-size:18px;
+line-height:32px;
+}
+
+.about-image img{
+width:100%;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+/* SERVICES */
+
+.services-title{
+text-align:center;
+font-size:45px;
+margin-top:20px;
+color:#111;
+}
+
+.services{
+padding:70px 8%;
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+}
+
+.card{
+background:white;
+padding:40px 30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+text-align:center;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+}
+
+.card i{
+font-size:50px;
+color:gold;
+margin-bottom:20px;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:25px;
+}
+
+/* GREEN ENERGY */
+
+.green-energy{
+padding:90px 8%;
+background:#dcfce7;
+}
+
+.green-box{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.green-box img{
+width:100%;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.green-text h2{
+font-size:45px;
+margin-bottom:20px;
+color:#166534;
+}
+
+.green-text p{
+font-size:18px;
+line-height:30px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:90px 8%;
+background:black;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+.whatsapp-btn{
+background:#25D366;
+color:white;
+margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero-content h1{
+font-size:36px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.green-box{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo-box">
+
+<img src="logo.jpg">
+
+<h2>Shree Sai Nath Enterprises</h2>
+
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<img src="logo.jpg" class="hero-logo">
+
+<h1>Shree Sai Nath Enterprises</h1>
+
+<p>
+Solar & Electrical Services in Varanasi
+</p>
+
+<a href="#contact" class="btn">
+Contact Us
+</a>
+
+</div>
+
+</section>
+
+<!-- COUNTER -->
+
+<section class="counter-section">
+
+<div class="counter-box">
+
+<div class="counter-card">
+
+<h2>2000+</h2>
+
+<p>Successful Solar Installations</p>
+
+</div>
+
+<div class="counter-card">
+
+<h2>5+</h2>
+
+<p>Years Experience</p>
+
+</div>
+
+<div class="counter-card">
+
+<h2>100%</h2>
+
+<p>Customer Satisfaction</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="about-text">
+
+<h2>About Company</h2>
+
+<p>
+
+Shree Sai Nath Enterprises provides solar installation,
+electrical maintenance, solar repair,
+inverter support and green energy solutions in
+Fulwariya Road, Varanasi.
+
+</p>
+
+</div>
+
+<div class="about-image">
+
+<img src="solar.jpg">
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<h2 class="services-title">
+Our Services
+</h2>
+
+<section class="services" id="services">
+
+<div class="card">
+
+<i class="fa-solid fa-solar-panel"></i>
+
+<h3>Solar Installation</h3>
+
+<p>
+Professional rooftop solar installation.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h3>Electrical Work</h3>
+
+<p>
+Electrical maintenance and support.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-screwdriver-wrench"></i>
+
+<h3>Maintenance</h3>
+
+<p>
+Solar repair and inverter services.
+</p>
+
+</div>
+
+</section>
+
+<!-- GREEN ENERGY -->
+
+<section class="green-energy">
+
+<div class="green-box">
+
+<div>
+
+<img src="green.jpg">
+
+</div>
+
+<div class="green-text">
+
+<h2>Green Energy Future</h2>
+
+<p>
+
+We promote clean and renewable solar energy solutions
+for homes, offices and industries.
+
+Our company has successfully completed
+2000+ solar installations across many areas.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>
+<b>Address:</b> Fulwariya Road, Varanasi
+</p>
+
+<p>
+<b>Phone:</b> 9956950705
+</p>
+
+<p>
+<b>WhatsApp:</b> 9956950705
+</p>
+
+<a
+href="https://wa.me/919956950705"
+class="btn whatsapp-btn">
+
+Chat on WhatsApp
+
+</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Shree Sai Nath Enterprises
+</p>
+
+</footer>
+
+</body>
+</html>
+
+
+
+
